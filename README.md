@@ -17,6 +17,10 @@
 
 [5. 🥚 Eggururu](https://github.com/GreenTasteCandy/Portfolio?tab=readme-ov-file#5--eggururu)
 
+[6. 🃏 Card Crusaders](https://github.com/GreenTasteCandy/Portfolio?tab=readme-ov-file#6--card-crusaders)
+
+[7. 🔔 Hotel Napolitan](https://github.com/GreenTasteCandy/Portfolio?tab=readme-ov-file#7--hotel-napolitan)
+
 ---
 
 ## 1. 🪶 Eggururu Classic
