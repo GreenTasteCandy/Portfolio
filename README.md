@@ -117,8 +117,8 @@
 + 플레이 영상 : https://youtu.be/M7BWQ0LcUF4?si=3M4019p_b4W8jhDm
 + 주요 담당 업무
     + 이동 및 점프, 코요테 타임과 점프 버퍼링등의 2D 플랫포머 장르적 문법을 기술적으로 구현.
-    + 2D Lighting을 사용, 게임 내 자연스러운 광원 효과 제작.
-    + Post Processing을 활용, 스테이지 별 환경 효과와 어빌리티 스킬 사용 시 화면 연출 제작.
+    + 오브젝트와 게임 내 연출을 이벤트 단위로 분리/관리하여 제작.
+    + 대화 및 연출 구조를 데이터 테이블 화 하여 관리할 수 있고, 이를 파싱하여 사용할 수 있도록 제작.
 
 [Hotel Napolitan README.md](https://github.com/GreenTasteCandy/Portfolio/blob/main/06_HotelNapolitan/06_README.md)
 
